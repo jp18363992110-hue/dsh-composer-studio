@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Composer assistant: prompt polish and live dictation",
+    "description": "Optimizes composer prompts with the current project context and shows speech-to-text output while you speak, using the configured cloud or local recognizer.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Composer assistant">
+  <rect width="64" height="64" rx="16" fill="#2f4a3d"/>
+  <path d="M16 23h25a5 5 0 0 1 5 5v9a5 5 0 0 1-5 5H30l-8 6v-6h-6a5 5 0 0 1-5-5v-9a5 5 0 0 1 5-5Z" fill="#f7f1e3"/>
+  <path d="m51 7 2.1 5.9L59 15l-5.9 2.1L51 23l-2.1-5.9L43 15l5.9-2.1L51 7Z" fill="#f2c66d"/>
+  <path d="M20 29h16M20 34h10" fill="none" stroke="#2f4a3d" stroke-width="3" stroke-linecap="round"/>
+</svg>

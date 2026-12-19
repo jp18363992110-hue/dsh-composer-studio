@@ -1,0 +1,7 @@
+# Replace the stock voice activity with the live streaming implementation in
+# this bundle. The underlying speech providers and settings page stay enabled.
+- id: ui-voice-input
+  disabled: true
+- insert:
+    - id: composer-studio
+      name: '@local/dsh-composer-studio'
