@@ -23,6 +23,30 @@
 - `cordis.patch.yml`：bundle 补丁。
 - `docs/DETAIL.md`：插件详情页。
 
+## 从 Git 安装到另一台电脑
+
+仓库地址：<https://github.com/jp18363992110-hue/dsh-composer-studio>
+
+前置条件：
+
+- 目标电脑的 DSH 版本与 `^0.3.0-rc.4` 兼容；`client.js` 是从 DSH 0.3.0-rc.4 的语音客户端生成的。
+- 先在 DSH 的插件页启用内置的“语音输入”Bundle（`@deepseek-ai/dsh-experimental-voice-input-bundle`），提供语音 Provider、设置页和 `speech.transcribe`。
+- macOS 上需要授予 DSH 麦克风权限；使用云端识别时需要登录 DeepSeek 或配置 API key，使用 SenseVoice 本地识别时需要在语音插件页下载模型。
+
+在目标电脑的终端中执行（profile 名通常是 `desktop`，Web CLI 可能是 `web`）：
+
+```bash
+dsh plugin --profile desktop add github:jp18363992110-hue/dsh-composer-studio
+```
+
+固定到某个提交的安装方式：
+
+```bash
+dsh plugin --profile desktop add github:jp18363992110-hue/dsh-composer-studio#<完整提交SHA>
+```
+
+也可以让 DSH Agent 调用 `plugin_manager` 的 `install_bundle`，传入相同的 Git spec 作为 `target`。安装会自动启用 bundle；如果当前 DSH 启用了 HMR，通常无需重启。若语音输入仍在，确认 `ui-voice-input` 已被本插件的 `cordis.patch.yml` 替换，并允许麦克风权限。
+
 ## 重建客户端
 
 客户端产物由 DSH 0.3.0-rc.4 自带的 `@deepseek-ai/dsh-experimental-client-ui-voice-input/lib/client.js` 派生。安装该 DSH 版本后，将原始产物放到 `src/voice-client.original.js`，然后：
